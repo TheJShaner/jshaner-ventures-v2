@@ -53,7 +53,7 @@ const organizationSchema = {
   logo: "https://jshaner.ventures/images/logo-main.png",
   image: "https://jshaner.ventures/images/logo-main.png",
   description: "Practical SEO, AI visibility, websites, automation, and training for small businesses.",
-  telephone: "+1-570-291-7887",
+  telephone: "+1-570-360-8689",
   email: "ops@jshaner.ventures",
   address: {
     "@type": "PostalAddress",
@@ -78,7 +78,7 @@ const organizationSchema = {
   contactPoint: {
     "@type": "ContactPoint",
     email: "ops@jshaner.ventures",
-    telephone: "+1-570-291-7887",
+    telephone: "+1-570-360-8689",
     contactType: "sales",
   },
 };
