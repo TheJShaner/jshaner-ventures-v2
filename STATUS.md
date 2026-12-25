@@ -1,11 +1,12 @@
 # jshaner-ventures-v2 — STATUS
-_Updated: 2026-08-12 by Codex_
+_Updated: 2026-12-25 by Claude_
 
 **What it is:** JShaner Ventures public website/project shell.
 **Stack:** Next.js 16, React 19, Tailwind CSS 4, TypeScript, Geist, Vercel Analytics, Vercel Speed Insights.
 **State:** Live.
 **Runs how:** `cd /Users/jshaner/HQ/DEV/ACTIVE/jshaner-ventures-v2 && npm run dev`; default Next.js local URL is `http://localhost:3000`.
 **What's done:**
+- 2026-12-25: new logo in the home hero, header, tab icon and link preview.
 - Local `main` is three commits ahead of `origin/main` after a focused form/CSP reliability pass; nothing pushed.
 - Standard Next.js scripts exist for dev, build, start, and lint.
 - Source lives under `src/app` and `src/components`, with robots and sitemap routes present.
