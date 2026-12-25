@@ -55,7 +55,7 @@ export default function HomePage() {
           {/* Logo Graphic */}
           <div className="hidden lg:flex w-1/3 flex-col items-center justify-center gap-4 relative translate-x-[-12px] translate-y-[24px]">
             <div className="w-full relative flex items-center justify-center">
-              <div className="absolute inset-0 border border-primary/20 rotate-45 animate-[pulse_6s_ease-in-out_infinite]" />
+              <div className="absolute -inset-5 border border-primary/20 animate-[pulse_6s_ease-in-out_infinite]" />
               <div className="relative z-10 w-full overflow-hidden flex items-center justify-center">
                 <Image
                   src="/images/logo-hero.jpg"
