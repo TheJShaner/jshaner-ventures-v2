@@ -130,7 +130,10 @@ export default function FreeAuditPage() {
               type="text"
               inputMode="url"
               autoComplete="url"
-              pattern="\S+\.\S+"
+              autoCapitalize="none"
+              autoCorrect="off"
+              spellCheck={false}
+              pattern="\s*\S+\.\S+\s*"
               title="Your website address, like yoursite.com"
               name="website"
               required

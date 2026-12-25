@@ -306,10 +306,10 @@ export default function ServicesPage() {
               I run my own business on the exact same thing — when we talk, I&apos;ll show you mine.
             </p>
             <p className="max-w-3xl text-sm leading-relaxed text-slate-400">
-              It starts with a $350 Data Audit, so we know your information is ready to build on. Then the
-              Systems Sprint below: you walk away with your business mapped, one fix built and working, and
-              a priced roadmap for the rest. No mystery invoices — every piece of
-              your OS gets a number before it gets built.
+              It starts with a $350 Data Audit: I look at where your business information lives and whether
+              it&apos;s ready to build on. Then comes the Systems Sprint below: you walk away with your
+              business mapped, one fix built and working, and a priced roadmap for the rest. No mystery
+              invoices — every piece of your OS gets a number before it gets built.
             </p>
           </div>
         </div>
@@ -362,7 +362,7 @@ export default function ServicesPage() {
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Training and handoff on everything built</li>
             </ul>
             <p className="text-xs text-slate-400">
-              Every Sprint needs a $350 Data Audit first. The $350 is credited if you book within 30 days.
+              Every Sprint needs a $350 Data Audit first. The $350 comes off your Sprint price if you book within 30 days.
             </p>
             <p className="text-xs text-slate-400">
               Bigger builds — dashboards, CRM, AI reception, multi-step automation — are only quoted from a

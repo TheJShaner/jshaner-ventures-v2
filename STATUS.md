@@ -9,7 +9,7 @@ _Updated: 2026-12-25 by Claude (branch `overnight/site-truth`, not pushed)_
 - 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:
   - `/services`: missed-call text-back removed (no texting tool running), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
   - Vault and llms files say coming soon; "Identity Verified" badge removed from Authority.
-  - Audit form accepts `yoursite.com`; form requests time out after 15 seconds; success message gets focus; icon names hidden from screen readers.
+  - Audit form accepts `yoursite.com` (stray spaces too; no phone auto-capitals); form requests time out after 15 seconds; success message gets focus; icon names hidden from screen readers.
 - Standard Next.js scripts exist for dev, build, start, and lint.
 - Source lives under `src/app` and `src/components`, with robots and sitemap routes present.
 - Vercel project metadata is present.

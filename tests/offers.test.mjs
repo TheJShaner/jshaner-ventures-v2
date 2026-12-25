@@ -15,6 +15,6 @@ test("services page says a Data Audit comes before any Sprint", () => {
 test("audit form accepts a website typed without https://", () => {
   const page = read("src/app/free-audit/page.tsx");
   const pattern = new RegExp(`^(?:${page.match(/pattern="([^"]+)"/)[1]})$`, "v");
-  for (const ok of ["yoursite.com", "www.yoursite.com/about", "https://yoursite.com"]) assert.match(ok, pattern);
+  for (const ok of ["yoursite.com", "www.yoursite.com/about", "https://yoursite.com", "yoursite.com "]) assert.match(ok, pattern);
   for (const bad of ["none", "my site"]) assert.doesNotMatch(bad, pattern);
 });
