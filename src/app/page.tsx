@@ -54,16 +54,16 @@ export default function HomePage() {
 
           {/* Logo Graphic */}
           <div className="hidden lg:flex w-1/3 flex-col items-center justify-center gap-4 relative translate-x-[-12px] translate-y-[24px]">
-            <div className="w-80 relative flex items-center justify-center">
+            <div className="w-full relative flex items-center justify-center">
               <div className="absolute inset-0 border border-primary/20 rotate-45 animate-[pulse_6s_ease-in-out_infinite]" />
-              <div className="relative z-10 w-full p-4 overflow-hidden flex items-center justify-center">
+              <div className="relative z-10 w-full overflow-hidden flex items-center justify-center">
                 <Image
                   src="/images/logo-hero.jpg"
                   alt="JShaner Ventures Logo"
-                  width={1000}
-                  height={1000}
+                  width={1260}
+                  height={1020}
                   priority
-                  sizes="(min-width: 1024px) 320px, 1px"
+                  sizes="(min-width: 1024px) 400px, 1px"
                   className="w-full h-auto object-contain filter drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"
                 />
               </div>
