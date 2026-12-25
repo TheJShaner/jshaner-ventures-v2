@@ -120,6 +120,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      <p className="text-sm text-text-muted">
+        Based in Muncy. I work with businesses in Montoursville, Williamsport, and nearby counties.{" "}
+        <Link href="/service-area" className="text-primary underline underline-offset-4 hover:text-primary/80">
+          See where I go and what we can do online
+        </Link>
+      </p>
+
       {/* Who you're working with */}
       <section className="grid w-full grid-cols-1 items-stretch gap-8 border-t border-grid-line/50 pt-6 md:gap-12 md:pt-8 lg:grid-cols-12">
         <div className="lg:col-span-5 flex flex-col gap-6">

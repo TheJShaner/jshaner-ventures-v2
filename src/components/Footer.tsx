@@ -12,7 +12,7 @@ export default function Footer() {
         <div>SYSTEM: ONLINE</div>
       </div>
       <div className="max-w-xl text-center leading-relaxed">
-        JShaner Ventures · Muncy, PA 17756 · <a href="tel:+15703608689" className="hover:text-primary transition-colors">570-360-8689</a> · Also serving Muncy, Montoursville, Williamsport, Lycoming County &amp; all of North Central PA
+        JShaner Ventures · Muncy, PA 17756 · <a href="tel:+15703608689" className="hover:text-primary transition-colors">570-360-8689</a> · Serving Muncy, Montoursville, Williamsport &amp; <Link href="/service-area" className="hover:text-primary transition-colors underline underline-offset-4">nearby counties</Link>
       </div>
       <div>&copy; 2026 JSHANER VENTURES. ALL RIGHTS RESERVED.</div>
       <nav aria-label="Footer navigation" className="flex gap-4">

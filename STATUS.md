@@ -1,5 +1,5 @@
 # jshaner-ventures-v2 — STATUS
-_Updated: 2026-12-25 by Claude (branch `overnight/site-truth`, not pushed)_
+_Updated: 2026-12-25 by Claude (branch `overnight/local-pages`, on top of `overnight/site-truth`, not pushed)_
 
 **What it is:** JShaner Ventures public website/project shell.
 **Stack:** Next.js 16, React 19, Tailwind CSS 4, TypeScript, Geist, Vercel Analytics, Vercel Speed Insights.
@@ -10,6 +10,7 @@ _Updated: 2026-12-25 by Claude (branch `overnight/site-truth`, not pushed)_
   - `/services`: missed-call text-back removed (no texting tool running), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
   - Vault and llms files say coming soon; "Identity Verified" badge removed from Authority.
   - Audit form accepts `yoursite.com` (stray spaces too; no phone auto-capitals); form requests time out after 15 seconds; success message gets focus; icon names hidden from screen readers.
+- 2026-12-25: branch `overnight/local-pages` (local only) adds `/service-area`, linked from home, services, footer, sitemap and llms.txt. One page on purpose: near-copy town pages are doorway pages to Google. Areas live once in `src/lib/service-area.ts`; keep them equal to the Google Business Profile.
 - Standard Next.js scripts exist for dev, build, start, and lint.
 - Source lives under `src/app` and `src/components`, with robots and sitemap routes present.
 - Vercel project metadata is present.

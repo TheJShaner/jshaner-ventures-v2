@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { areaServed } from "@/lib/service-area";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -62,13 +63,7 @@ const organizationSchema = {
     postalCode: "17756",
     addressCountry: "US",
   },
-  areaServed: [
-    { "@type": "City", name: "Muncy, PA" },
-    { "@type": "City", name: "Montoursville, PA" },
-    { "@type": "City", name: "Williamsport, PA" },
-    { "@type": "AdministrativeArea", name: "Lycoming County, PA" },
-    { "@type": "AdministrativeArea", name: "North Central Pennsylvania" },
-  ],
+  areaServed,
   founder: {
     "@type": "Person",
     "@id": "https://jshaner.ventures/authority#jonathan",

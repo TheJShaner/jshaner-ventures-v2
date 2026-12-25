@@ -89,6 +89,13 @@ export default function ServicesPage() {
         </p>
       </div>
 
+      <p className="text-sm text-text-muted">
+        Based in Muncy, PA.{" "}
+        <Link href="/service-area" className="text-primary underline underline-offset-4 hover:text-primary/80">
+          See the towns and counties I serve
+        </Link>
+      </p>
+
       {/* Founding Rates Banner */}
       <div className="flex items-start gap-3 border border-amber-500/30 bg-amber-500/5 px-5 py-4">
         <MaterialIcon icon="lock_clock" className="mt-0.5 flex-shrink-0 text-amber-400 text-lg" />
