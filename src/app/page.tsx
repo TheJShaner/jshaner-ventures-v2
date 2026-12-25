@@ -58,10 +58,10 @@ export default function HomePage() {
               <div className="absolute inset-0 border border-primary/20 rotate-45 animate-[pulse_6s_ease-in-out_infinite]" />
               <div className="relative z-10 w-full p-4 overflow-hidden flex items-center justify-center">
                 <Image
-                  src="/images/logo-main.png"
+                  src="/images/logo-hero.jpg"
                   alt="JShaner Ventures Logo"
-                  width={883}
-                  height={850}
+                  width={1000}
+                  height={1000}
                   priority
                   sizes="(min-width: 1024px) 320px, 1px"
                   className="w-full h-auto object-contain filter drop-shadow-[0_0_15px_rgba(56,189,248,0.3)]"

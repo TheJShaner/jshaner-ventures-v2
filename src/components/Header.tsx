@@ -20,7 +20,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-grid-line bg-background/90 px-4 py-4 backdrop-blur-md sm:px-6 md:flex md:h-[64px] md:items-center md:justify-between md:py-3">
       <Link href="/" className="flex min-w-0 items-center gap-3 text-text-main sm:gap-4">
         <Image
-          src="/images/logo-header.png"
+          src="/images/logo-header-v2.jpg"
           alt="JShaner Ventures"
           width={40}
           height={40}

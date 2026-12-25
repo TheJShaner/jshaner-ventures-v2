@@ -35,9 +35,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/logo-main.png",
-        width: 883,
-        height: 850,
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
         alt: "JShaner Ventures Logo",
       },
     ],
@@ -50,8 +50,8 @@ const organizationSchema = {
   "@id": "https://jshaner.ventures/#business",
   name: "JShaner Ventures",
   url: "https://jshaner.ventures",
-  logo: "https://jshaner.ventures/images/logo-main.png",
-  image: "https://jshaner.ventures/images/logo-main.png",
+  logo: "https://jshaner.ventures/images/logo-hero.jpg",
+  image: "https://jshaner.ventures/images/logo-hero.jpg",
   description: "Practical SEO, AI visibility, websites, automation, and training for small businesses.",
   telephone: "+1-570-360-8689",
   email: "ops@jshaner.ventures",
