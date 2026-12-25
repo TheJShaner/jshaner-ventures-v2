@@ -1,12 +1,15 @@
 # jshaner-ventures-v2 — STATUS
-_Updated: 2026-08-12 by Codex_
+_Updated: 2026-12-25 by Claude (branch `overnight/site-truth`, not pushed)_
 
 **What it is:** JShaner Ventures public website/project shell.
 **Stack:** Next.js 16, React 19, Tailwind CSS 4, TypeScript, Geist, Vercel Analytics, Vercel Speed Insights.
 **State:** Live.
 **Runs how:** `cd /Users/jshaner/HQ/DEV/ACTIVE/jshaner-ventures-v2 && npm run dev`; default Next.js local URL is `http://localhost:3000`.
 **What's done:**
-- Local `main` is three commits ahead of `origin/main` after a focused form/CSP reliability pass; nothing pushed.
+- 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:
+  - `/services`: missed-call text-back removed (no texting tool running), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
+  - Vault and llms files say coming soon; "Identity Verified" badge removed from Authority.
+  - Audit form accepts `yoursite.com`; form requests time out after 15 seconds; success message gets focus; icon names hidden from screen readers.
 - Standard Next.js scripts exist for dev, build, start, and lint.
 - Source lives under `src/app` and `src/components`, with robots and sitemap routes present.
 - Vercel project metadata is present.
@@ -18,4 +21,4 @@ _Updated: 2026-08-12 by Codex_
 - Production deployment and live Formspree delivery were not tested during this offline pass.
 - `/vault` remains an intentional seven-card COMING SOON/locked surface.
 **Depends on:** Vercel, JShaner Ventures content, public positioning decisions, domain/deployment setup.
-**Next action:** Verify the two live Formspree submissions after deployment; decide whether to retire the five unused create-next-app SVG assets.
+**Next action:** Jonathan reviews `overnight/site-truth` (pushing deploys). Decisions and evidence: `PORTFOLIO-CONTROL/overnight-2026-12-25/9-website-truth.md`. Then verify the two live Formspree submissions after deployment; decide whether to retire the five unused create-next-app SVG assets.

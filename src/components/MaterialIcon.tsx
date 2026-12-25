@@ -7,6 +7,7 @@ interface MaterialIconProps {
 export default function MaterialIcon({ icon, className = "", filled = false }: MaterialIconProps) {
   return (
     <span
+      aria-hidden="true"
       className={`material-symbols-outlined ${className}`}
       style={filled ? { fontVariationSettings: "'FILL' 1" } : undefined}
     >

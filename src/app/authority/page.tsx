@@ -194,13 +194,6 @@ export default function AuthorityPage() {
               </div>
             </div>
 
-            {/* Security Badge */}
-            <div className="mt-8 flex items-center gap-4 px-6 opacity-40">
-              <MaterialIcon icon="verified_user" className="text-3xl" />
-              <div className="font-mono text-[9px] uppercase tracking-widest leading-tight">
-                Identity Verified<br />Public Record Access Granted
-              </div>
-            </div>
           </div>
         </aside>
       </div>

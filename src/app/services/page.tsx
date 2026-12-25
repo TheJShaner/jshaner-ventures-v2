@@ -61,7 +61,7 @@ const serviceSchema = {
       },
       {
         "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Business Systems Sprint", description: "3-day deep dive: map your workflows, build one quick win, and deliver a fixed-price roadmap for everything else. $2,500." },
+        itemOffered: { "@type": "Service", name: "Business Systems Sprint", description: "3-day deep dive: map your workflows, build one quick win, and deliver a fixed-price roadmap for everything else. Requires a $350 Data Audit first. $2,500." },
         priceSpecification: { "@type": "PriceSpecification", price: "2500", priceCurrency: "USD" },
       },
       {
@@ -127,7 +127,7 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-6 border border-grid-line bg-surface/30 p-6">
             <div>
               <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary">Signal</p>
-              <p className="text-sm text-slate-500 line-through">$997/mo</p>
+              <p className="text-sm text-slate-400 line-through">$997/mo</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-3xl font-bold text-white">$497</span>
                 <span className="text-sm text-slate-400">/month</span>
@@ -149,12 +149,9 @@ export default function ServicesPage() {
 
           {/* Core */}
           <div className="relative flex flex-col gap-6 border border-primary bg-surface/30 p-6">
-            <div className="absolute right-0 top-0 bg-primary px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-background">
-              Most Popular
-            </div>
             <div>
               <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary">Core</p>
-              <p className="text-sm text-slate-500 line-through">$1,597/mo</p>
+              <p className="text-sm text-slate-400 line-through">$1,597/mo</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-3xl font-bold text-white">$797</span>
                 <span className="text-sm text-slate-400">/month</span>
@@ -179,7 +176,7 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-6 border border-grid-line bg-surface/30 p-6">
             <div>
               <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary">Growth</p>
-              <p className="text-sm text-slate-500 line-through">$2,500/mo</p>
+              <p className="text-sm text-slate-400 line-through">$2,500/mo</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-3xl font-bold text-white">$1,497</span>
                 <span className="text-sm text-slate-400">/month</span>
@@ -219,7 +216,7 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-4 border border-grid-line bg-surface/30 p-6">
             <div>
               <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary">Starter Page</p>
-              <p className="text-sm text-slate-500 line-through">$397</p>
+              <p className="text-sm text-slate-400 line-through">$397</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-2xl font-bold text-white">$222</span>
                 <span className="text-sm text-slate-400">one-time</span>
@@ -241,7 +238,7 @@ export default function ServicesPage() {
           <div className="flex flex-col gap-4 border border-grid-line bg-surface/30 p-6">
             <div>
               <p className="mb-2 font-mono text-xs uppercase tracking-widest text-primary">Starter Site</p>
-              <p className="text-sm text-slate-500 line-through">$1,500</p>
+              <p className="text-sm text-slate-400 line-through">$1,500</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-2xl font-bold text-white">$1,200</span>
                 <span className="text-sm text-slate-400">one-time</span>
@@ -309,8 +306,9 @@ export default function ServicesPage() {
               I run my own business on the exact same thing — when we talk, I&apos;ll show you mine.
             </p>
             <p className="max-w-3xl text-sm leading-relaxed text-slate-400">
-              It starts with the Systems Sprint below: you walk away with your business mapped, one fix
-              built and working, and a priced roadmap for the rest. No mystery invoices — every piece of
+              It starts with a $350 Data Audit, so we know your information is ready to build on. Then the
+              Systems Sprint below: you walk away with your business mapped, one fix built and working, and
+              a priced roadmap for the rest. No mystery invoices — every piece of
               your OS gets a number before it gets built.
             </p>
           </div>
@@ -330,11 +328,10 @@ export default function ServicesPage() {
               </p>
             </div>
             <ul className="flex flex-col gap-2 text-sm text-slate-300">
-              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Missed-call text-back, so after-hours callers get an instant reply</li>
-              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Review requests on autopilot after every job</li>
+              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Review request setup: your review link, a QR code, and a message to send after each job</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Google Business Profile overhaul</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />AI-visibility fix pack (schema, metadata, llms.txt)</li>
-              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Lead follow-up sequence for your existing contact list</li>
+              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Lead follow-up emails, set up in the email tool you already use</li>
             </ul>
             <Link href="/contact" className="mt-auto flex items-center justify-center border border-primary/50 px-4 py-3 text-xs font-bold uppercase tracking-widest text-primary transition-all hover:bg-primary hover:text-background">
               Pick Your Fix
@@ -364,6 +361,9 @@ export default function ServicesPage() {
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Day 3: 30/60/90 roadmap with a fixed price on every item</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Training and handoff on everything built</li>
             </ul>
+            <p className="text-xs text-slate-400">
+              Every Sprint needs a $350 Data Audit first. The $350 is credited if you book within 30 days.
+            </p>
             <p className="text-xs text-slate-400">
               Bigger builds — dashboards, CRM, AI reception, multi-step automation — are only quoted from a
               sprint roadmap. You&apos;ll know exactly what a system costs before you spend another dollar,

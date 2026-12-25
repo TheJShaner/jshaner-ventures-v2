@@ -51,25 +51,25 @@ Upskilling local business teams on prompt engineering, digital hygiene, and AI t
 
 ## Vault — Operational Assets
 
-### SEO Node Restructure [ACTIVE] [SCRIPTS]
+### SEO Node Restructure [COMING SOON] [SCRIPTS]
 Automated Python script to audit and restructure local business markup for Answer Engine Optimization.
 
-### Customer Service AI [BUILD] [AI_TOOLS]
+### Customer Service AI [COMING SOON] [AI_TOOLS]
 Fine-tuned LLM model setup for handling Tier 1 local service inquiries and appointment scheduling.
 
-### GovCon Compliance Checklist [ACTIVE] [GOVCON]
+### GovCon Compliance Checklist [COMING SOON] [GOVCON]
 Standard operating procedure document for NIST 800-171 preliminary compliance for sub-contractors.
 
-### Lead Extraction Node [ACTIVE] [SCRIPTS]
+### Lead Extraction Node [COMING SOON] [SCRIPTS]
 Data scraping utility designed to interface with public directories to build structured B2B contact lists.
 
-### Zapier Workflow Templates [BUILD] [AI_TOOLS]
+### Zapier Workflow Templates [COMING SOON] [AI_TOOLS]
 Pre-configured automation nodes connecting CRM inputs to dispatch systems for rapid deployment.
 
-### Past Performance Matrix [ACTIVE] [GOVCON]
+### Past Performance Matrix [COMING SOON] [GOVCON]
 Spreadsheet template for organizing commercial past performance data into GovCon-ready formats.
 
-### Military Leadership Frameworks [ACTIVE] [GOVCON]
+### Military Leadership Frameworks [COMING SOON] [GOVCON]
 Battle-tested decision-making models and command structures adapted for SMB operational efficiency and team cohesion.
 
 ---

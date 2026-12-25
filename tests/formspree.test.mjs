@@ -16,6 +16,7 @@ test("submits form data with Formspree's JSON response header", async () => {
   assert.equal(captured.url, "https://formspree.io/f/test");
   assert.equal(captured.init.method, "POST");
   assert.equal(captured.init.body, formData);
+  assert.ok(captured.init.signal instanceof AbortSignal, "a hung request must time out");
   assert.deepEqual(captured.init.headers, { Accept: "application/json" });
 });
 

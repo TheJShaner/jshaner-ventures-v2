@@ -40,7 +40,7 @@ export default function ContactPage() {
 
       {/* Form */}
       {submitted ? (
-        <section className="glass-panel flex flex-col items-center gap-6 p-6 text-center sm:p-10 md:p-12">
+        <section role="status" tabIndex={-1} ref={(el) => el?.focus()} className="glass-panel flex flex-col items-center gap-6 p-6 text-center sm:p-10 md:p-12">
           <MaterialIcon icon="check_circle" className="text-accent text-5xl" />
           <h2 className="text-text-main text-2xl font-mono font-medium">
             Transmission Received.

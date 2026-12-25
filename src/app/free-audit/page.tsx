@@ -61,7 +61,7 @@ export default function FreeAuditPage() {
 
       {/* Form */}
       {submitted ? (
-        <section className="glass-panel flex flex-col items-center gap-6 p-6 text-center sm:p-10 md:p-12">
+        <section role="status" tabIndex={-1} ref={(el) => el?.focus()} className="glass-panel flex flex-col items-center gap-6 p-6 text-center sm:p-10 md:p-12">
           <MaterialIcon icon="check_circle" className="text-accent text-5xl" />
           <h2 className="text-text-main text-2xl font-mono font-medium">
             Audit Queued.
@@ -127,10 +127,14 @@ export default function FreeAuditPage() {
             </label>
             <input
               id="audit-website"
-              type="url"
+              type="text"
+              inputMode="url"
+              autoComplete="url"
+              pattern="\S+\.\S+"
+              title="Your website address, like yoursite.com"
               name="website"
               required
-              placeholder="https://yoursite.com"
+              placeholder="yoursite.com"
               aria-label="Your website URL"
               className="w-full bg-surface/50 border border-grid-line px-4 py-3 font-sans text-sm text-text-main transition-colors placeholder:text-text-muted/50 focus:border-primary focus:outline-none"
             />

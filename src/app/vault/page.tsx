@@ -88,7 +88,7 @@ export default function VaultPage() {
         <div className="flex items-start gap-4">
           <MaterialIcon icon="memory" className="text-text-muted mt-1" />
           <p className="text-text-main text-sm md:text-base font-normal leading-relaxed tracking-wide font-mono uppercase">
-            <span className="text-primary font-bold">AI ABSTRACT:</span> Secure repository of operational assets. Contains deployable AI scripts, business optimization tools, and documentation for GovCon readiness. Assets are categorized by deployment status and functional requirement. Access strictly governed by technical utility. No marketing fluff—only executable code and strategic documentation.
+            <span className="text-primary font-bold">AI ABSTRACT:</span> Planned scripts, business tools, and GovCon readiness documents. Everything listed here is coming soon; nothing is available to download yet.
           </p>
         </div>
       </section>

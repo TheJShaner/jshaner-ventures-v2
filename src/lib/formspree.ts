@@ -8,6 +8,7 @@ export async function submitFormspree(
       method: "POST",
       body: formData,
       headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(15_000),
     });
     return response.ok;
   } catch {

@@ -7,7 +7,7 @@ JShaner Ventures is a professional services firm specializing in Search Engine O
 ## Pages
 - [Home](https://jshaner.ventures/) — Company overview, mission, and principal consultant bio
 - [Services](https://jshaner.ventures/services) — Technical service vectors: SEO/AEO, AI Integration, Technical Training
-- [Vault](https://jshaner.ventures/vault) — Repository of operational assets, scripts, tools, and GovCon documentation
+- [Vault](https://jshaner.ventures/vault) — Planned scripts, tools, and GovCon documentation (coming soon; nothing available yet)
 - [Authority](https://jshaner.ventures/authority) — Professional profile, credentials, and leadership foundation
 - [Roadmap](https://jshaner.ventures/roadmap) — Strategic trajectory from military service through GovCon readiness
 - [Free Audit](https://jshaner.ventures/free-audit) — Complimentary website SEO, AI visibility, and technical architecture audit
