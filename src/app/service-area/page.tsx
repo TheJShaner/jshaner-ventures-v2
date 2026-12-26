@@ -135,8 +135,7 @@ export default function ServiceAreaPage() {
       <section className="flex flex-col gap-4 border-t border-grid-line/50 pt-6 md:pt-8">
         <h2 className="text-2xl font-semibold tracking-[-0.02em] text-text-main">Check your Google listing yourself</h2>
         <p className="max-w-3xl leading-relaxed text-text-muted">
-          Search your business name on your phone and look at these five things. Fixing them is free. My own
-          listing showed an old phone number until December 2026, so it&apos;s easy to miss.
+          Search your business name on your phone and look at these five things. Fixing them is free.
         </p>
         <ol className="list-decimal space-y-2 pl-5 leading-relaxed text-text-main marker:text-primary">
           {checks.map((check) => (

@@ -1,12 +1,12 @@
 # jshaner-ventures-v2 — STATUS
-_Updated: 2026-12-26 by Claude (branch `website-update-1226`, not pushed)_
+_Updated: 2026-12-26 by Claude (pushed to `main`)_
 
 **What it is:** JShaner Ventures public website/project shell.
 **Stack:** Next.js 16, React 19, Tailwind CSS 4, TypeScript, Geist, Vercel Analytics, Vercel Speed Insights.
 **State:** Live.
 **Runs how:** `cd /Users/jshaner/HQ/DEV/ACTIVE/jshaner-ventures-v2 && npm run dev`; default Next.js local URL is `http://localhost:3000`.
 **What's done:**
-- 2026-12-26: branch `website-update-1226` (local only) combines the new logo, `overnight/local-pages`, and a trimmed `/free-audit`: promises only SEO score, AI visibility score and every check; form now also asks business name, what you do, town and state (the AI check needs them). 11 tests, lint and build pass; form tested with sending faked.
+- 2026-12-26: pushed to `main` on Jonathan's go (from branch `website-update-1226`): combines the new logo, `overnight/local-pages`, and a trimmed `/free-audit`: promises only SEO score, AI visibility score and every check; form now also asks business name, what you do, town and state (the AI check needs them). 12 tests, lint and build pass; form tested with sending faked.
 - 2026-12-25: new logo in the home hero, header, tab icon and link preview.
 - 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:
   - `/services`: missed-call text-back stays on the page (Jonathan 2026-12-26; it still has to be set up), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
@@ -24,4 +24,4 @@ _Updated: 2026-12-26 by Claude (branch `website-update-1226`, not pushed)_
 - Production deployment and live Formspree delivery were not tested during this offline pass.
 - `/vault` remains an intentional seven-card COMING SOON/locked surface.
 **Depends on:** Vercel, JShaner Ventures content, public positioning decisions, domain/deployment setup.
-**Next action:** Jonathan reviews `website-update-1226`; merging to `main` and pushing deploys. Still his call on `/services`: AI reception (guarantee replaced with "You always see the work" and the 50-100 citations line cut, 2026-12-26) (`PORTFOLIO-CONTROL/overnight-2026-12-25/9-website-truth.md`). After deploy, send one real test through `/free-audit` and `/contact`.
+**Next action:** Jonathan goes over the live pages. Still his call on `/services`: AI reception (guarantee replaced with "You always see the work" and the 50-100 citations line cut, 2026-12-26) (`PORTFOLIO-CONTROL/overnight-2026-12-25/9-website-truth.md`). Then send one real test through `/free-audit` and `/contact`.
