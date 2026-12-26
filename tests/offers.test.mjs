@@ -30,5 +30,5 @@ test("audit form asks for everything the AI check needs, and promises only what 
 test("services page promises to show the work, not a result nobody controls", () => {
   const page = read("src/app/services/page.tsx");
   assert.match(page, /You always see the work/);
-  assert.doesNotMatch(page, /guarantee/i);
+  assert.doesNotMatch(page, /guarantee|citation/i);
 });

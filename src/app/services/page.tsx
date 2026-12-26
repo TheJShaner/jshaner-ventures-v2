@@ -31,7 +31,7 @@ const serviceSchema = {
       },
       {
         "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Core SEO + AI Visibility", description: "SEO, AI visibility, citations, reporting, and quarterly automation support. $797/month." },
+        itemOffered: { "@type": "Service", name: "Core SEO + AI Visibility", description: "SEO, AI visibility, reporting, and quarterly automation support. $797/month." },
         priceSpecification: { "@type": "PriceSpecification", price: "797", priceCurrency: "USD", billingDuration: "P1M" },
       },
       {
@@ -169,7 +169,6 @@ export default function ServicesPage() {
             <ul className="flex flex-col gap-2 text-sm text-slate-300">
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Everything in Signal</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />5 blog articles/month</li>
-              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />50–100 local citations/month</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />1 AI workflow automation/quarter</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />AI visibility checks across ChatGPT, Perplexity, Claude, and similar tools</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Bi-weekly strategy calls</li>
