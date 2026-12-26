@@ -4,8 +4,8 @@ import test from "node:test";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 
-test("services page does not sell missed-call text-back before the texting tools run", () => {
-  assert.doesNotMatch(read("src/app/services/page.tsx"), /missed-call text-?back/i);
+test("services page offers missed-call text-back (Jonathan, 2026-12-26)", () => {
+  assert.match(read("src/app/services/page.tsx"), /missed-call text-?back/i);
 });
 
 test("services page says a Data Audit comes before any Sprint", () => {

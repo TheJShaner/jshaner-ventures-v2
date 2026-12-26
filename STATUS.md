@@ -9,7 +9,7 @@ _Updated: 2026-12-26 by Claude (branch `website-update-1226`, not pushed)_
 - 2026-12-26: branch `website-update-1226` (local only) combines the new logo, `overnight/local-pages`, and a trimmed `/free-audit`: promises only SEO score, AI visibility score and every check; form now also asks business name, what you do, town and state (the AI check needs them). 11 tests, lint and build pass; form tested with sending faked.
 - 2026-12-25: new logo in the home hero, header, tab icon and link preview.
 - 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:
-  - `/services`: missed-call text-back removed (no texting tool running), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
+  - `/services`: missed-call text-back stays on the page (Jonathan 2026-12-26; it still has to be set up), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
   - Vault and llms files say coming soon; "Identity Verified" badge removed from Authority.
   - Audit form accepts `yoursite.com` (stray spaces too; no phone auto-capitals); form requests time out after 15 seconds; success message gets focus; icon names hidden from screen readers.
 - 2026-12-25: branch `overnight/local-pages` (local only) adds `/service-area`, linked from home, services, footer, sitemap and llms.txt. One page on purpose: near-copy town pages are doorway pages to Google. Areas live once in `src/lib/service-area.ts`; keep them equal to the Google Business Profile.

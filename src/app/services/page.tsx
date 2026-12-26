@@ -335,6 +335,7 @@ export default function ServicesPage() {
               </p>
             </div>
             <ul className="flex flex-col gap-2 text-sm text-slate-300">
+              <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Missed-call text-back, so after-hours callers get an instant reply</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Review request setup: your review link, a QR code, and a message to send after each job</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />Google Business Profile overhaul</li>
               <li className="flex items-start gap-2"><span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 bg-primary" />AI-visibility fix pack (schema, metadata, llms.txt)</li>
