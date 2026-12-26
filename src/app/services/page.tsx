@@ -460,13 +460,13 @@ export default function ServicesPage() {
         </Link>
       </section>
 
-      {/* Guarantee */}
+      {/* Open work */}
       <div className="flex flex-col items-start gap-4 border border-grid-line/50 bg-surface/20 p-6 sm:flex-row">
-        <MaterialIcon icon="verified" className="mt-1 flex-shrink-0 text-3xl text-primary" />
+        <MaterialIcon icon="visibility" className="mt-1 flex-shrink-0 text-3xl text-primary" />
         <div>
-          <p className="font-semibold text-white">90-Day Guarantee</p>
+          <p className="font-semibold text-white">You always see the work</p>
           <p className="mt-1 text-sm text-slate-400">
-            On any monthly retainer: if your AI visibility score does not improve within 90 days, we work an additional month free. Simple as that.
+            Every month you get a plain-English list of what I did and what you paid for. Want to see the work itself? Ask, and I&apos;ll show you.
           </p>
         </div>
       </div>

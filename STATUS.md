@@ -24,4 +24,4 @@ _Updated: 2026-12-26 by Claude (branch `website-update-1226`, not pushed)_
 - Production deployment and live Formspree delivery were not tested during this offline pass.
 - `/vault` remains an intentional seven-card COMING SOON/locked surface.
 **Depends on:** Vercel, JShaner Ventures content, public positioning decisions, domain/deployment setup.
-**Next action:** Jonathan reviews `website-update-1226`; merging to `main` and pushing deploys. Still his call on `/services`: AI reception, 50-100 citations a month, 90-day guarantee (`PORTFOLIO-CONTROL/overnight-2026-12-25/9-website-truth.md`). After deploy, send one real test through `/free-audit` and `/contact`.
+**Next action:** Jonathan reviews `website-update-1226`; merging to `main` and pushing deploys. Still his call on `/services`: AI reception, 50-100 citations a month (guarantee replaced with "You always see the work", 2026-12-26) (`PORTFOLIO-CONTROL/overnight-2026-12-25/9-website-truth.md`). After deploy, send one real test through `/free-audit` and `/contact`.
