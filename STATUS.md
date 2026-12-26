@@ -1,11 +1,12 @@
 # jshaner-ventures-v2 — STATUS
-_Updated: 2026-12-25 by Claude (branch `overnight/local-pages`, on top of `overnight/site-truth`, not pushed)_
+_Updated: 2026-12-26 by Claude (branch `website-update-1226`, not pushed)_
 
 **What it is:** JShaner Ventures public website/project shell.
 **Stack:** Next.js 16, React 19, Tailwind CSS 4, TypeScript, Geist, Vercel Analytics, Vercel Speed Insights.
 **State:** Live.
 **Runs how:** `cd /Users/jshaner/HQ/DEV/ACTIVE/jshaner-ventures-v2 && npm run dev`; default Next.js local URL is `http://localhost:3000`.
 **What's done:**
+- 2026-12-25: new logo in the home hero, header, tab icon and link preview.
 - 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:
   - `/services`: missed-call text-back removed (no texting tool running), Data Audit required before a Sprint, review and follow-up fixes worded as deliverable, "Most Popular" badge removed.
   - Vault and llms files say coming soon; "Identity Verified" badge removed from Authority.
