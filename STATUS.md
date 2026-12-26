@@ -6,6 +6,7 @@ _Updated: 2026-12-26 by Claude (pushed to `main`)_
 **State:** Live.
 **Runs how:** `cd /Users/jshaner/HQ/DEV/ACTIVE/jshaner-ventures-v2 && npm run dev`; default Next.js local URL is `http://localhost:3000`.
 **What's done:**
+- 2026-12-26: `/service-area` help box also links Penn State's Veterans Business Outreach Center (Jonathan's call).
 - 2026-12-26: pushed to `main` on Jonathan's go (from branch `website-update-1226`): combines the new logo, `overnight/local-pages`, and a trimmed `/free-audit`: promises only SEO score, AI visibility score and every check; form now also asks business name, what you do, town and state (the AI check needs them). 12 tests, lint and build pass; form tested with sending faked.
 - 2026-12-25: new logo in the home hero, header, tab icon and link preview.
 - 2026-12-25: `main` matches the live site. Branch `overnight/site-truth` (local only) holds a truth pass:

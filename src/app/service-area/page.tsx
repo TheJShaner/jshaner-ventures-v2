@@ -159,12 +159,17 @@ export default function ServiceAreaPage() {
           </p>
         </div>
         <div className="border border-grid-line bg-surface/30 p-6">
-          <h2 className="mb-3 text-lg font-semibold text-text-main">Need a business plan or loan help? Start here, free</h2>
+          <h2 className="mb-3 text-lg font-semibold text-text-main">Need a business plan or loan help? Start here</h2>
           <p className="text-sm leading-relaxed text-text-muted">
             That&apos;s not my work. The Penn State Small Business Development Center gives no-charge
             consulting to businesses in Lycoming, Clinton, Centre, and Mifflin counties.{" "}
             <a href="https://sbdc.psu.edu/consulting/" className={linkClass}>See what they do</a>{" "}or{" "}
             <a href="https://sbdc.psu.edu/contact-us/" className={linkClass}>find the Williamsport office</a>
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-text-muted">
+            Veteran, Guard, Reserve, or military spouse? Penn State also has a Veterans Business Outreach
+            Center with business coaching and training across Pennsylvania.{" "}
+            <a href="https://vboc.psu.edu/services/" className={linkClass}>See the veteran center</a>
           </p>
         </div>
       </section>
