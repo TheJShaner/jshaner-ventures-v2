@@ -161,9 +161,6 @@ export default function RoadmapPage() {
               <h2 className="mb-6 font-mono text-xl font-bold tracking-tight text-white sm:text-2xl md:text-3xl">
                 SYSTEMS READY FOR <span className="text-primary">STRATEGIC PARTNERSHIP</span>
               </h2>
-              <p className="font-mono text-slate-500 text-xs uppercase tracking-widest mb-8">
-                Establish secure communication channels via encrypted gateway
-              </p>
               <Link href="/contact" className="inline-block w-full bg-primary px-8 py-3 font-mono text-sm font-bold uppercase tracking-widest text-background transition-colors hover:bg-white sm:w-auto">
                 Inquire for Strategic Partnerships
               </Link>

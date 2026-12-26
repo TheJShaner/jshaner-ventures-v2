@@ -32,3 +32,10 @@ test("services page promises to show the work, not a result nobody controls", ()
   assert.match(page, /You always see the work/);
   assert.doesNotMatch(page, /guarantee|citation/i);
 });
+
+test("phone is tap-to-call in the footer, contact, audit and legal pages", () => {
+  for (const file of ["src/components/Footer.tsx", "src/app/contact/page.tsx", "src/app/free-audit/page.tsx", "src/app/legal/page.tsx"]) {
+    assert.match(read(file), /href="tel:\+15703608689"/, file);
+  }
+  assert.doesNotMatch(read("src/app/roadmap/page.tsx"), /encrypted gateway/i);
+});

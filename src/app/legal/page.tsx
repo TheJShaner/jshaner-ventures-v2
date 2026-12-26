@@ -105,6 +105,10 @@ export default function LegalPage() {
           Questions regarding these policies may be directed to{" "}
           <a href="mailto:ops@jshaner.ventures" className="text-primary hover:text-text-main transition-colors">
             ops@jshaner.ventures
+          </a>{" "}
+          or{" "}
+          <a href="tel:+15703608689" className="text-primary hover:text-text-main transition-colors">
+            570-360-8689
           </a>
         </p>
       </section>

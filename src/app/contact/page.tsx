@@ -196,6 +196,13 @@ export default function ContactPage() {
         </p>
         <div className="flex flex-wrap gap-6">
           <a
+            href="tel:+15703608689"
+            className="flex items-center gap-2 font-mono text-sm text-primary transition-colors hover:text-text-main"
+          >
+            <MaterialIcon icon="call" className="text-[18px]" />
+            570-360-8689
+          </a>
+          <a
             href="mailto:ops@jshaner.ventures"
             className="flex items-center gap-2 break-all font-mono text-sm text-primary transition-colors hover:text-text-main"
           >
