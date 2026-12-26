@@ -206,8 +206,8 @@ export default function HomePage() {
             <p className="font-mono text-xs text-primary uppercase tracking-widest mb-3">Step 2 — Fixed price</p>
             <h3 className="text-text-main text-lg font-semibold mb-2">Pick a fix</h3>
             <p className="text-text-muted text-sm leading-relaxed">
-              Some findings you can fix yourself — the audit tells you how. For the rest, every service
-              has a price on it. You pick, I build.
+              Some findings you can fix yourself. For the rest, every service has a price on it. You pick, I
+              build.
             </p>
           </div>
           <div className="border border-grid-line bg-surface/30 p-6">

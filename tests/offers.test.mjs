@@ -18,3 +18,11 @@ test("audit form accepts a website typed without https://", () => {
   for (const ok of ["yoursite.com", "www.yoursite.com/about", "https://yoursite.com", "yoursite.com "]) assert.match(ok, pattern);
   for (const bad of ["none", "my site"]) assert.doesNotMatch(bad, pattern);
 });
+
+test("audit form asks for everything the AI check needs, and promises only what the report shows", () => {
+  const page = read("src/app/free-audit/page.tsx");
+  for (const name of ["name", "email", "business", "service", "town", "website"]) {
+    assert.match(page, new RegExp(`name="${name}"\\s+required`), name);
+  }
+  assert.doesNotMatch(page, /fix plan|critical issues|missed opportunities|full diagnostic/i);
+});

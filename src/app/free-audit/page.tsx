@@ -17,7 +17,7 @@ export default function FreeAuditPage() {
           <MaterialIcon icon="terminal" className="text-primary text-sm mt-1" filled />
           <p className="font-mono text-sm text-text-muted leading-relaxed uppercase tracking-wider">
             <span className="text-primary mr-2">SYS_MSG:</span>
-            Complimentary audit of your website&apos;s search visibility, AI readiness, and technical architecture. No commitment required. Results delivered within 48 hours.
+            Free check of your website&apos;s SEO and AI visibility. No commitment. Results within 48 hours.
           </p>
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function FreeAuditPage() {
           Free Website <span className="text-primary">Audit.</span>
         </h1>
         <p className="mt-4 max-w-xl text-base leading-relaxed text-text-muted sm:text-lg">
-          Submit your site. We&apos;ll run a full diagnostic and deliver a tactical report — on us.
+          Send me your website. I&apos;ll score your SEO, ask AI assistants whether they recommend you, and email you what I find.
         </p>
       </section>
 
@@ -43,9 +43,7 @@ export default function FreeAuditPage() {
         {[
           { icon: "query_stats", label: "SEO Score" },
           { icon: "smart_toy", label: "AI Visibility Score" },
-          { icon: "error_outline", label: "Critical Issues" },
-          { icon: "lightbulb", label: "Missed Opportunities" },
-          { icon: "checklist", label: "Step-by-Step Fix Plan" },
+          { icon: "checklist", label: "Every Check We Ran" },
         ].map((item) => (
           <div
             key={item.label}
@@ -64,10 +62,10 @@ export default function FreeAuditPage() {
         <section role="status" tabIndex={-1} ref={(el) => el?.focus()} className="glass-panel flex flex-col items-center gap-6 p-6 text-center sm:p-10 md:p-12">
           <MaterialIcon icon="check_circle" className="text-accent text-5xl" />
           <h2 className="text-text-main text-2xl font-mono font-medium">
-            Audit Queued.
+            Got it.
           </h2>
           <p className="text-text-muted font-sans max-w-md">
-            Your site has been submitted for analysis. Expect your report within 48 hours.
+            I&apos;ll check your site and email your results within 48 hours.
           </p>
         </section>
       ) : (
@@ -115,6 +113,52 @@ export default function FreeAuditPage() {
                 required
                 placeholder="you@company.com"
                 aria-label="Your email address"
+                className="w-full bg-surface/50 border border-grid-line px-4 py-3 font-sans text-sm text-text-main transition-colors placeholder:text-text-muted/50 focus:border-primary focus:outline-none"
+              />
+            </div>
+          </div>
+
+          {/* The AI check needs all three; see lead-extractor audit-lead --name --category --city --state */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="flex flex-col gap-2">
+              <label htmlFor="audit-business" className="font-mono text-xs text-primary uppercase tracking-widest">
+                Business name
+              </label>
+              <input
+                id="audit-business"
+                type="text"
+                name="business"
+                required
+                autoComplete="organization"
+                placeholder="Your business"
+                className="w-full bg-surface/50 border border-grid-line px-4 py-3 font-sans text-sm text-text-main transition-colors placeholder:text-text-muted/50 focus:border-primary focus:outline-none"
+              />
+            </div>
+            <div className="flex flex-col gap-2">
+              <label htmlFor="audit-service" className="font-mono text-xs text-primary uppercase tracking-widest">
+                What you do
+              </label>
+              <input
+                id="audit-service"
+                type="text"
+                name="service"
+                required
+                autoComplete="off"
+                placeholder="Plumber, daycare, diner"
+                className="w-full bg-surface/50 border border-grid-line px-4 py-3 font-sans text-sm text-text-main transition-colors placeholder:text-text-muted/50 focus:border-primary focus:outline-none"
+              />
+            </div>
+            <div className="flex flex-col gap-2">
+              <label htmlFor="audit-town" className="font-mono text-xs text-primary uppercase tracking-widest">
+                Town and state
+              </label>
+              <input
+                id="audit-town"
+                type="text"
+                name="town"
+                required
+                autoComplete="off"
+                placeholder="Muncy, PA"
                 className="w-full bg-surface/50 border border-grid-line px-4 py-3 font-sans text-sm text-text-main transition-colors placeholder:text-text-muted/50 focus:border-primary focus:outline-none"
               />
             </div>

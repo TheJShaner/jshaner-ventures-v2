@@ -11,7 +11,7 @@ JShaner Ventures is a professional services firm specializing in Search Engine O
 - [Authority](https://jshaner.ventures/authority) — Professional profile, credentials, and leadership foundation
 - [Roadmap](https://jshaner.ventures/roadmap) — Strategic trajectory from military service through GovCon readiness
 - [Service Area](https://jshaner.ventures/service-area) — Towns and counties served from Muncy, PA; what is done on site and online
-- [Free Audit](https://jshaner.ventures/free-audit) — Complimentary website SEO, AI visibility, and technical architecture audit
+- [Free Audit](https://jshaner.ventures/free-audit) — Free check of a website's SEO and AI visibility
 - [Contact](https://jshaner.ventures/contact) — Engagement intake form and direct contact channels
 
 ## Services
